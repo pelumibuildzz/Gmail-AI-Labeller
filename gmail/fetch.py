@@ -1,4 +1,4 @@
-def fetch_latest_emails(service, max_results=10):
+def fetch_latest_emails(service, max_results=50):
     """
     Fetch latest emails and return them in the format:
     {id, subject, sender, snippet, isLabelled}
