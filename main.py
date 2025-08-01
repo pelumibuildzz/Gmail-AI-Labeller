@@ -46,7 +46,7 @@ def main():
         
         # Step 3: Fetch latest emails
         print("\n📬 Fetching latest emails...")
-        max_emails = 20  # Adjust this number as needed
+        max_emails = 50  # Adjust this number as needed
         emails = fetch_latest_emails(service, max_results=max_emails)
         
         if not emails:
